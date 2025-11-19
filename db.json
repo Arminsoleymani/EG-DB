@@ -1,0 +1,1558 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "submenu": [
+        {
+          "id": 1,
+          "title": "Play",
+          "items": [
+            {
+              "id": 1,
+              "title": "Fortnite",
+              "icon": "fortnite",
+              "href": "LogoFortniteIcon"
+            },
+            {
+              "id": 2,
+              "title": "Rocket League",
+              "icon": "rocket-league",
+              "href": "LogoRocketLeagueIcon"
+            },
+            {
+              "id": 3,
+              "title": "Fall Guys",
+              "icon": "fall-guys",
+              "href": "LogoFallGuysIcon"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Discover",
+          "items": [
+            {
+              "id": 1,
+              "title": "Epic Games Store",
+              "icon": "store",
+              "href": "LogoEpicGamesShield"
+            },
+            { "id": 2, "title": "Fab", "icon": "fab", "href": "LogoFabIcon" },
+            {
+              "id": 3,
+              "title": "Sketchfab",
+              "icon": "sketchfab",
+              "href": "LogoSketchfabIcon"
+            },
+            {
+              "id": 4,
+              "title": "ArtStation",
+              "icon": "artstation",
+              "href": "LogoArtStationIcon"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Create",
+          "items": [
+            {
+              "id": 1,
+              "title": "Unreal Engine",
+              "icon": "unreal",
+              "href": "LogoUnrealEngineIcon"
+            },
+            {
+              "id": 2,
+              "title": "Create in Fortnite",
+              "icon": "fortnite",
+              "href": "LogoFortniteIcon"
+            },
+            {
+              "id": 3,
+              "title": "MetaHuman",
+              "icon": "metahuman",
+              "href": "LogoMetaHumanIcon"
+            },
+            {
+              "id": 4,
+              "title": "Twinmotion",
+              "icon": "twinmotion",
+              "href": "LogoTwinmotionIcon"
+            },
+            {
+              "id": 5,
+              "title": "RealityScan",
+              "icon": "realityscan",
+              "href": "LogoRealityScanIcon"
+            },
+            {
+              "id": 6,
+              "title": "Epic Online Services",
+              "icon": "eos",
+              "href": "LogoEpicGamesShield"
+            },
+            {
+              "id": 7,
+              "title": "Publish on Epic Games Store",
+              "icon": "publish",
+              "href": "LogoEpicGamesShield"
+            },
+            {
+              "id": 8,
+              "title": "Kids Web Services",
+              "icon": "kws",
+              "href": "LogoKidsWebServicesIcon"
+            },
+            {
+              "id": 9,
+              "title": "Developer Community",
+              "icon": "community",
+              "href": "LogoEpicGamesShield"
+            }
+          ]
+        }
+      ]
+    },
+    { "id": 2, "title": "Suport", "href": "#", "submenu": null },
+    {
+      "id": 3,
+      "title": "Distribute",
+      "href": "#",
+      "submenu": [
+        { "id": 1, "title": "Epic-game-sub1" },
+        { "id": 1, "title": "Epic-game-sub2" },
+        { "id": 1, "title": "Epic-game-sub3" }
+      ]
+    }
+  ],
+  "mainSlider": [
+    {
+      "id": 1,
+      "title": "Fornite",
+      "titlemain": "OUT NOW",
+      "describ": "Time to make some noise! New Tyler, the Creator Outfits have landed in Fortnite.",
+      "fee": null,
+      "button1": "See In Shop",
+      "button2": null,
+      "imgMain": "https://cdn2.unrealengine.com/egs-fortnite-tyler-the-creator-carousel-desktop-1920x1080-818aff1b628a.jpg?resize=1&w=1280&h=720&quality=medium",
+      "imgThumb": "https://cdn2.unrealengine.com/egs-fortnite-tyler-the-creator-carousel-thumb-1200x1600-2c94d7d3a6e4.jpg?resize=1&w=96&h=128&quality=medium",
+      "logo": "https://cdn2.unrealengine.com/egs-fortnite-tyler-the-creator-carousel-logo-350x100-c493bbaae543.png"
+    },
+    {
+      "id": 2,
+      "title": "Anno 117: Pax Romana",
+      "titlemain": "BUILD YOUR ROMAN EMPIRE!",
+      "describ": "Experience the premier builder and design the cities of your dreams at the peak of the Roman Empire. Available now!",
+      "button1": "Buy Now",
+      "button2": "Add to Wishlist",
+      "fee": "€59.99",
+      "imgMain": "https://cdn2.unrealengine.com/egs-anno-117-pax-romana-carousel-desktop-1920x1080-38235212f6fb.jpg?resize=1&w=1280&h=720&quality=medium",
+      "imgThumb": "https://cdn2.unrealengine.com/egs-anno-117-pax-romana-carousel-thumb-1200x1600-0394ee05489b.jpg?resize=1&w=96&h=128&quality=medium",
+      "logo": "https://cdn2.unrealengine.com/egs-anno-117-carousel-logo-350x100-e6cec3402b4e.png"
+    },
+    {
+      "id": 3,
+      "title": "Marvel Rivals",
+      "titlemain": "SEASON 5.0 OUT NOW",
+      "describ": "The brand new season is now available! Join us to explore the new heroes: Gambit and Rogue, and discover the new map: Times Square!",
+      "fee": "Free",
+      "button1": "Play For Free",
+      "button2": "Add to Wishlist",
+      "imgMain": "https://cdn2.unrealengine.com/egs-marvel-rivals-season-5-desktop-1920x1080-cf2e84cd55b1.jpg?resize=1&w=1280&h=720&quality=medium",
+      "imgThumb": "https://cdn2.unrealengine.com/egs-marvel-rivals-season-5-thumb-1200x1600-49cd70c263ec.jpg?resize=1&w=96&h=128&quality=medium",
+      "logo": "https://cdn2.unrealengine.com/egs-marvel-rivals-carousel-logo-350x141-d34127eafe14.png"
+    },
+    {
+      "id": 4,
+      "title": "Where Winds Meet",
+      "titlemain": "OUT NOW",
+      "describ": "Write your own Wuxia legend in the winds of a fractured dynasty as you explore an epic open world RPG.",
+      "fee": "Free",
+      "button1": "Play For Free",
+      "button2": "Add to Wishlist",
+      "imgMain": "https://cdn2.unrealengine.com/egs-where-winds-meet-carousel-desktop-1920x1080-be985266a2c7.jpg",
+      "imgThumb": "https://cdn2.unrealengine.com/egs-where-winds-meet-carousel-thumb-3-1200x1600-b435eb16e45b.jpg?resize=1&w=96&h=128&quality=medium",
+      "logo": "https://cdn2.unrealengine.com/egs-where-winds-meet-carousel-logo-350x350-6eff371c9170.png"
+    },
+    {
+      "id": 5,
+      "title": "RIDE 6",
+      "titlemain": "PRE-PURCHASE NOW AVAILABLE",
+      "describ": "Hop on your bike and pre-purchase RIDE 6 nowon Epic Games Store! It isn't just about riding, it's about who you become on your bike.",
+      "fee": "€59.99",
+      "button1": "Pre-Purchase Now",
+      "button2": "Add to Wishlist",
+      "imgMain": "https://cdn2.unrealengine.com/egs-ride-6-carousel-desktop-1920x1080-bb57bf821703.jpg?resize=1&w=1280&h=720&quality=medium",
+      "imgThumb": "https://cdn2.unrealengine.com/egs-ride-6-carousel-thumb-1200x1600-488c39ac0678.jpg?resize=1&w=96&h=128&quality=medium",
+      "logo": "https://cdn2.unrealengine.com/egs-ride-6-carousel-logo-350x96-f9979be0d50f.png"
+    },
+    {
+      "id": 6,
+      "title": "Epic Savings",
+      "titlemain": "NOVEMBER 13 - NOVEMBER 27",
+      "describ": "Save up to 60% on must-play games and discover new adventures. Plus, earn 20% back with Epic Rewards.",
+      "fee": null,
+      "button1": "Save Now",
+      "button2": null,
+      "imgMain": "https://cdn2.unrealengine.com/epic-savings-november-desktop-carousel-asset-3c9c15ea9d0c.avif?resize=1&w=1280&h=720&quality=medium",
+      "imgThumb": "https://cdn2.unrealengine.com/en-epic-savings-november-carousel-thumbnail-1200x1600-4ec3061e2c28.jpg?resize=1&w=96&h=128&quality=medium",
+      "logo": "https://cdn2.unrealengine.com/en-epic-savings-april-carousel-logo-350x221-2d0e8b1a9d6e.png"
+    }
+  ],
+  "slider1": [
+    {
+      "id": 1,
+      "title": "ARC Raiders",
+      "img": "https://cdn1.epicgames.com/spt-assets/9e8b37541e614575b4de303d2c2e44cf/arc-raiders-hrxqv.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "ARC Raiders",
+      "off": null,
+      "before": null,
+      "after": "€39.99",
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Where Winds Meet",
+      "img": "https://cdn1.epicgames.com/spt-assets/a55e4c8b015d445195aab2f028deace6/where-winds-meet-gd7a4.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Where Winds Meet",
+      "off": null,
+      "before": null,
+      "after": null,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Jurassic World Evolution 3",
+      "img": "https://cdn1.epicgames.com/spt-assets/496885083a2942a9a3196abde1aae34d/anning-1tq5z.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Jurassic World Evolution 3",
+      "off": "-50%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 4,
+      "title": "RAVEN2",
+      "img": "https://cdn1.epicgames.com/spt-assets/b5a63290fb914349b2c6506a9b5619eb/raven2-10kdi.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "RAVEN2",
+      "off": null,
+      "before": null,
+      "after": "Free",
+      "badge": "First Run"
+    },
+    {
+      "id": 5,
+      "title": "Anima: Gate of Memories I-Il Remaster",
+      "img": "https://cdn1.epicgames.com/spt-assets/eb4d4d5b46df4de7a74027e193f49857/anima-gate-of-memories-iii-remaster-4ecfh.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Anima: Gate of Memories I-Il Remaster",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 6,
+      "title": "ARC Raiders",
+      "img": "https://cdn1.epicgames.com/spt-assets/9e8b37541e614575b4de303d2c2e44cf/arc-raiders-hrxqv.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "ARC Raiders",
+      "off": null,
+      "before": null,
+      "after": "€39.99",
+      "badge": null
+    },
+    {
+      "id": 7,
+      "title": "Where Winds Meet",
+      "img": "https://cdn1.epicgames.com/spt-assets/a55e4c8b015d445195aab2f028deace6/where-winds-meet-gd7a4.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Where Winds Meet",
+      "off": null,
+      "before": null,
+      "after": null,
+      "badge": null
+    },
+    {
+      "id": 8,
+      "title": "Jurassic World Evolution 3",
+      "img": "https://cdn1.epicgames.com/spt-assets/496885083a2942a9a3196abde1aae34d/anning-1tq5z.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Jurassic World Evolution 3",
+      "off": "-50%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 9,
+      "title": "RAVEN2",
+      "img": "https://cdn1.epicgames.com/spt-assets/b5a63290fb914349b2c6506a9b5619eb/raven2-10kdi.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "RAVEN2",
+      "off": null,
+      "before": null,
+      "after": "Free",
+      "badge": "First Run"
+    },
+    {
+      "id": 10,
+      "title": "Anima: Gate of Memories I-Il Remaster",
+      "img": "https://cdn1.epicgames.com/spt-assets/eb4d4d5b46df4de7a74027e193f49857/anima-gate-of-memories-iii-remaster-4ecfh.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Anima: Gate of Memories I-Il Remaster",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    }
+  ],
+  "slider2": [
+    {
+      "id": 1,
+      "title": "Grand Theft Auto V Enhanced",
+      "img": "https://cdn1.epicgames.com/offer/c4763f236d08423eb47b4c3008779c84/EGS_AlanWake2_RemedyEntertainment_S2_1200x1600-c7c8091ddac0f9669c8e5905bca88aaa?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": null,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "ARC Raiders",
+      "img": "https://cdn1.epicgames.com/offer/77f2b98e2cef40c8a7437518bf420e47/EGS_Cyberpunk2077_CDPROJEKTRED_S2_03_1200x1600-b1847981214ac013383111fc457eb9c5?resize=1&w=360&h=480&quality=medium",
+      "alt": "Bounty Star",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Bounty Star",
+      "img": "https://cdn1.epicgames.com/epic/offer/RDR2PC1227_Epic Games_860x1148-860x1148-b4c2210ee0c3c3b843a8de399bfe7f5c.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "FULL METAL SCHOOLGIRL",
+      "off": "-50%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 4,
+      "title": "Grand Theft Auto V Enhanced",
+      "img": "https://cdn1.epicgames.com/offer/c4763f236d08423eb47b4c3008779c84/EGS_AlanWake2_RemedyEntertainment_S2_1200x1600-c7c8091ddac0f9669c8e5905bca88aaa?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": null,
+      "badge": null
+    },
+    {
+      "id": 5,
+      "title": "ARC Raiders",
+      "img": "https://cdn1.epicgames.com/offer/77f2b98e2cef40c8a7437518bf420e47/EGS_Cyberpunk2077_CDPROJEKTRED_S2_03_1200x1600-b1847981214ac013383111fc457eb9c5?resize=1&w=360&h=480&quality=medium",
+      "alt": "Bounty Star",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    }
+  ],
+  "slider3": [
+    {
+      "id": 1,
+      "title": "ARC Raiders",
+      "img": "https://cdn1.epicgames.com/spt-assets/9e8b37541e614575b4de303d2c2e44cf/arc-raiders-hrxqv.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "FULL METAL SCHOOLGIRL",
+      "img": "https://cdn1.epicgames.com/offer/a14a02aa3c8143729605eaf7c93d7501/EGS_Battlefield6_BattlefieldStudios_S2_1200x1600-a88625a836120c55650c83d17a010c25?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Grand Theft Auto V Enhanced",
+      "img": "https://cdn1.epicgames.com/offer/1d4d85b1051e41ee8f1a099e99d59f3f/EGS_EASPORTSFC26StandardEdition_EACANADA_S2_1200x1600-effee280c00b9890a0c5249d4b0e5c97?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 4,
+      "title": "Beacon of Neyda",
+      "img": "https://cdn1.epicgames.com/spt-assets/f551e4fb31b34bd19991a31ed23522b1/silent-hill-2-19wjd.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 5,
+      "title": "GODBREAKERS",
+      "img": "https://cdn1.epicgames.com/spt-assets/b1b378261bbc491ba9cedafb3a9d0a57/full-metal-schoolgirl-v3o61.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": null,
+      "after": null,
+      "badge": null
+    }
+  ],
+  "slider4": [
+    {
+      "id": 1,
+      "title": "Rocket League",
+      "img": "https://cdn1.epicgames.com/spt-assets/950c689c72814c19b60b6976a025e3ce/xociety-s19l3.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": "49.44$",
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 2,
+      "title": "Farcana",
+      "img": "https://cdn1.epicgames.com/spt-assets/8d136fc52fba40858d3c62001b9348b4/farcana-1iwbe.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 3,
+      "title": "Out of Time",
+      "img": "https://cdn1.epicgames.com/spt-assets/bdec776c26534fbf9c36d08fb9ba2899/out-of-time-1rrd9.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": "-11%",
+      "before": "49.44$",
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 4,
+      "title": "The Heirloom",
+      "img": "https://cdn1.epicgames.com/spt-assets/e702bff322f942dda862add05dbbf6b9/the-heirloom-1akrz.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 5,
+      "title": "Super Miaoyin",
+      "img": "https://cdn1.epicgames.com/spt-assets/1ad802c409e64dbc932557a01777959a/super-miaoyin-19qj6.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 6,
+      "title": "Countrytale 2010",
+      "img": "https://cdn1.epicgames.com/spt-assets/afb8e8589ca340049cad8bca64ff3182/countrytale-2010-17sgf.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    }
+  ],
+  "slider5": [
+    {
+      "id": 1,
+      "title": "Rocket League",
+      "img": "https://cdn1.epicgames.com/offer/cbd5b3d310a54b12bf3fe8c41994174f/EGS_VALORANT_RiotGames_S2_1200x1600-4c5338a8b14b8da8d45bd57298128673?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": "49.44$",
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 2,
+      "title": "Out of Time",
+      "img": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": "-11%",
+      "before": "49.44$",
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 3,
+      "title": "The Heirloom",
+      "img": "https://cdn1.epicgames.com/spt-assets/5c65df08b03a43eb8be026116ef8e979/five-nights-at-freddys-into-the-pit-161gk.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 4,
+      "title": "Super Miaoyin",
+      "img": "https://cdn1.epicgames.com/spt-assets/0b1283e5bfa64ad48f3862b79abc20b9/bendy-and-the-ink-machine-1lsmb.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    },
+    {
+      "id": 5,
+      "title": "Countrytale 2010",
+      "img": "https://cdn1.epicgames.com/offer/a14a02aa3c8143729605eaf7c93d7501/EGS_Battlefield6_BattlefieldStudios_S2_1200x1600-a88625a836120c55650c83d17a010c25?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "First Run"
+    }
+  ],
+  "slider6": [
+    {
+      "id": 1,
+      "title": "ARC Raiders",
+      "img": "https://cdn1.epicgames.com/spt-assets/909dbdb5fabb4002bc0d3f0382be5361/killing-floor-3-1yoza.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": null,
+      "before": null,
+      "after": "Free",
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "FULL METAL SCHOOLGIRL",
+      "img": "https://cdn1.epicgames.com/spt-assets/prod-nemesia/vampire-the-masquerade--bloodlines-2-w6pws.jpg?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": null,
+      "before": null,
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Grand Theft Auto V Enhanced",
+      "img": "https://cdn1.epicgames.com/spt-assets/3209b4dceba04b16bb97558f97c18ea9/33-immortals-9zmqb.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 4,
+      "title": "Beacon of Neyda",
+      "img": "https://cdn1.epicgames.com/offer/d6d8a7241f6841a8823f5a533a1564da/pdtall_1200x1600-0ae3ba7466eda85b563337ae5368c975?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "badge": null
+    },
+    {
+      "id": 5,
+      "title": "GODBREAKERS",
+      "img": "https://cdn1.epicgames.com/spt-assets/eb15454c010f4a748498cd3a62096a52/marvel-rivals-wq3mr.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "Grand Theft Auto V Enhanced",
+      "off": "-10%",
+      "before": null,
+      "after": null,
+      "badge": null
+    }
+  ],
+  "slider7": [
+    {
+      "id": 1,
+      "title": "Rocket League",
+      "img": "https://cdn1.epicgames.com/spt-assets/5c65df08b03a43eb8be026116ef8e979/five-nights-at-freddys-into-the-pit-161gk.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": "49.44$",
+      "after": "44.40$",
+      "badge": "Now on Epic"
+    },
+    {
+      "id": 2,
+      "title": "Out of Time",
+      "img": "https://cdn1.epicgames.com/spt-assets/5c3fa79d15c54e1a959d65db36e29315/serke-o4up0.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": "-11%",
+      "before": "49.44$",
+      "after": "44.40$",
+      "badge": "Now on Epic"
+    },
+    {
+      "id": 3,
+      "title": "The Heirloom",
+      "img": "https://cdn1.epicgames.com/offer/dae80c0d4e3b4d648498b48af609b8bb/EGS_ARKSurvivalAscended_StudioWildcard_Editions_S2_1200x1600-4610fd69cedc2a17f44226f10350c713?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "Now on Epic"
+    },
+    {
+      "id": 4,
+      "title": "Super Miaoyin",
+      "img": "https://cdn1.epicgames.com/spt-assets/faa94d194e07466490b2282410a1285c/dark-hours-d9kts.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "Now on Epic"
+    },
+    {
+      "id": 5,
+      "title": "Countrytale 2010",
+      "img": "https://cdn1.epicgames.com/spt-assets/92d7603ba11e4aac8caf158e66ae1431/the-sun-shines-over-us-1dmv8.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "off": null,
+      "before": null,
+      "after": "44.40$",
+      "badge": "Now on Epic"
+    }
+  ],
+  "news1": [
+    {
+      "id": 1,
+      "titlelit": "Check out the latest updates in Fortnite, from classic Battle Royale to Blitz and Delulu. There’s always something new in Fortnite!",
+      "titlebig": "This Week in Fortnite",
+      "imgsrc": "https://cdn2.unrealengine.com/fneco-keyart-25-egs-launcher-keyart-breaker-1920x1080-1920x1080-0b655fc3a84f.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "button": "Discover Now"
+    },
+    {
+      "id": 2,
+      "titlelit": "Be a goody two-shoes who stomps out the competition with Lisa Simpson!",
+      "titlebig": "Fortnite",
+      "imgsrc": "https://cdn2.unrealengine.com/fnbr-38-00-c6ms2-bart-social-share-1920x1080-1920x1080-835c8bbd9f8f.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "Fortnite",
+      "href": "#",
+      "button": "See In Shop"
+    },
+    {
+      "id": 3,
+      "titlelit": "Does whatever a Plopper pig does…including staying by your side in battle!",
+      "titlebig": "Fortnite",
+      "imgsrc": "https://cdn2.unrealengine.com/fnbr-38-00-c6ms2-plopper-social-1920x1080-1920x1080-a8873b579e0d.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "Fortnite",
+      "href": "#",
+      "button": "Learn More"
+    }
+  ],
+  "news2": [
+    {
+      "id": 1,
+      "titlelit": "",
+      "titlebig": "Destiny 2: Year of Prophecy",
+      "imgsrc": "https://cdn2.unrealengine.com/en-egs-deals-of-the-week-breaker-1920x1080-594f2f5b45c9.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "-50%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "val": "VAT Incl.",
+      "button": ""
+    },
+    {
+      "id": 2,
+      "titlelit": "Eat my shorts! Bart Simpson has landed in Fortnite.",
+      "titlebig": "Pathfinder: Wrath of the Righteous - Game of the Year Edition",
+      "imgsrc": "https://cdn2.unrealengine.com/en-egs-deals-of-the-week-breaker-1920x1080-ff434b92a648.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "Fortnite",
+      "href": "#",
+      "off": "-50%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "val": "VAT Incl.",
+      "button": ""
+    },
+    {
+      "id": 3,
+      "titlelit": "Everything's better with a Sidekick! Get the first Sidekick, Peels, in the Springfield Battle Pass.",
+      "titlebig": "Check out all the deals for this week.",
+      "imgsrc": "https://cdn2.unrealengine.com/en-sales-specials-dotw-breaker-asset-1920x1080-1313ee288796.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Browse"
+    }
+  ],
+  "news3": [
+    {
+      "id": 1,
+      "titlelit": "Drive like you’re in Springfield with Rocket League x The Simpsons!",
+      "titlebig": "Rocket League",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-rl-the-simpsons-breaker-1920x1080-1d94467b6e0f.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Learn More"
+    },
+    {
+      "id": 2,
+      "titlelit": "Battlefield 6 Season 1 is live. Discover new maps and Strikepoint, a new high-intensity mode.",
+      "titlebig": "Rocket League",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-battlefield-6-season-1-breaker-1920x1080-4bc00b830664.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "$44.99",
+      "val": "",
+      "button": ""
+    },
+    {
+      "id": 3,
+      "titlelit": "The Pride and Temperance Update is here! Get two new weapons, unlock new Ordeals, face new Chamber objectives, and more!",
+      "titlebig": "33 Immortals",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-33-immortals-pride-and-temperance-update-breaker-1920x1080-97f2bbb9f47b.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "$44.99",
+      "val": "",
+      "button": ""
+    }
+  ],
+  "news4": [
+    {
+      "id": 1,
+      "titlelit": "Cattiva, Chillet & more Pals have arrived! Earn crossover skins, top Deviations, and free Lightforge Loot Crate draws!",
+      "titlebig": "Once Human",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-once-human-palworld-collab-breaker-1920x1080-05e35b5633b9.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "Bounty Star",
+      "off": "",
+      "before": "",
+      "after": "",
+      "button": "Play For Free"
+    },
+    {
+      "id": 2,
+      "titlelit": "Absorb your enemies' powers, master your combat flow, and conquer the universe in this co-op action roguelite!",
+      "titlebig": "GODBREAKERS",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-godbreakers-breaker-1920x1080-375887cd9e21.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "Bounty Star",
+      "off": "-10%",
+      "before": "$49.99",
+      "after": "$44.99",
+      "button": ""
+    }
+  ],
+  "news5": [
+    {
+      "id": 1,
+      "titlelit": "From Red Dead 2 to The Long Dark, read how developers create fear in unexpected places.",
+      "titlebig": "Hidden horrors",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-editorial-hidden-horrors-breaker-1920x1080-a18c21034cba.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Read More"
+    },
+    {
+      "id": 2,
+      "titlelit": "Battlefield 6 Season 1 is live. Discover new maps and Strikepoint, a new high-intensity mode.",
+      "titlebig": "Rocket League",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-editorial-banishers-ghosts-of-new-eden-1920x1080-f5cd52e864c1.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Read More"
+    },
+    {
+      "id": 3,
+      "titlelit": "The Pride and Temperance Update is here! Get two new weapons, unlock new Ordeals, face new Chamber objectives, and more!",
+      "titlebig": "33 Immortals",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-editorial-evergreen-breaker-1920x1080-8a3de6eed62a.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Read More"
+    }
+  ],
+  "news6": [
+    {
+      "id": 1,
+      "titlelit": "Drive like you’re in Springfield with Rocket League x The Simpsons!",
+      "titlebig": "Rocket League",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-sales-specials-breaker-1280x721-8d81919a48e5.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Browse"
+    },
+    {
+      "id": 2,
+      "titlelit": "Battlefield 6 Season 1 is live. Discover new maps and Strikepoint, a new high-intensity mode.",
+      "titlebig": "Rocket League",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-free-games-breaker-jan-2024-1920x1080-028e40df3111.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Play Now"
+    },
+    {
+      "id": 3,
+      "titlelit": "The Pride and Temperance Update is here! Get two new weapons, unlock new Ordeals, face new Chamber objectives, and more!",
+      "titlebig": "33 Immortals",
+      "imgsrc": "https://cdn2.unrealengine.com/egs-non-game-apppromo-blog-1920x1080-59bd51d9d448.jpg?resize=1&w=854&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#",
+      "off": "",
+      "before": "",
+      "after": "",
+      "val": "",
+      "button": "Browse"
+    }
+  ],
+  "FreeGames": [
+    {
+      "id": 1,
+      "title": "Scourgebringer",
+      "imgtitle": "FREE NOW",
+      "dis": "Free Now - Nov 20 at 06:00 PM",
+      "imgsrc": "https://cdn1.epicgames.com/offer/c03a3687567a4cf3910ea5ec7279664e/b3b676d2-3004-47db-b004-b0886cbefc16-1200x1600-ae53ef4bf4c28af8c253c043c35c78d1_1200x1600-ae53ef4bf4c28af8c253c043c35c78d1?resize=1&w=360&h=480&quality=medium",
+      "alt": "Bendy and the Ink Machine",
+      "href": "#"
+    },
+    {
+      "id": 2,
+      "title": "Songs of Silence",
+      "imgtitle": "FREE NOW",
+      "dis": "Free Now - Nov 20 at 06:00 PM",
+      "imgsrc": "https://cdn1.epicgames.com/spt-assets/717e784a701e49bba02e27f7774e966a/songs-of-silence-ocrx5.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#"
+    },
+    {
+      "id": 3,
+      "title": "Zero Hour",
+      "imgtitle": "FREE NOW",
+      "dis": "Free Now - Nov 20 at 06:00 PM",
+      "imgsrc": "https://cdn1.epicgames.com/spt-assets/24397552e51f404d8f89e93ed383d35a/zero-hour-17o7j.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "Felix The Reaper",
+      "href": "#"
+    },
+    {
+      "id": 4,
+      "title": "Zoeti",
+      "imgtitle": "COMMING SOON",
+      "dis": "Free Nov 20 - Nov 27",
+      "imgsrc": "https://cdn1.epicgames.com/spt-assets/78af28ae56cb41e69cbca318bbc180e3/download-zoeti-offer-1potl.png?resize=1&w=360&h=480&quality=medium",
+      "alt": "This Week in Fortnite",
+      "href": "#"
+    }
+  ],
+  "colslider1": [
+    {
+      "id": 1,
+      "title": "Top Sellers",
+      "product": [
+        {
+          "id": 1,
+          "title": "ARC Raiders",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/9e8b37541e614575b4de303d2c2e44cf/arc-raiders-hrxqv.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "ARC Raiders",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "£30.99"
+        },
+        {
+          "id": 2,
+          "title": "EA SPORTS FC™ 26 Standard",
+          "imgsrc": "https://cdn1.epicgames.com/offer/1d4d85b1051e41ee8f1a099e99d59f3f/EGS_EASPORTSFC26StandardEdition_EACANADA_S2_1200x1600-effee280c00b9890a0c5249d4b0e5c97?resize=1&w=360&h=480&quality=medium",
+          "alt": "EA SPORTS FC 26",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "£59.99",
+          "badge": "Trial Available"
+        },
+        {
+          "id": 3,
+          "title": "Battlefield™ 6",
+          "imgsrc": "https://cdn1.epicgames.com/offer/a14a02aa3c8143729605eaf7c93d7501/EGS_Battlefield6_BattlefieldStudios_S2_1200x1600-a88625a836120c55650c83d17a010c25?resize=1&w=360&h=480&quality=medium",
+          "alt": "Battlefield 6",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "£59.99"
+        },
+        {
+          "id": 4,
+          "title": "Anno 117: Pax Romana",
+          "imgsrc": "https://cdn1.epicgames.com/offer/525cf92ef772437e98805aeb6e234b2a/EGST_StorePortrait_1200x1600_1200x1600-6eaef08ab42924ccb270ea329f122ca7?resize=1&w=360&h=480&quality=medium",
+          "alt": "Anno 117: Pax Romana",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "£49.99"
+        },
+        {
+          "id": 5,
+          "title": "Grand Theft Auto V Enhanced",
+          "imgsrc": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3?resize=1&w=360&h=480&quality=medium",
+          "alt": "Grand Theft Auto V Enhanced",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "£29.99"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Most Played",
+      "product": [
+        {
+          "id": 1,
+          "title": "Fortnite",
+          "imgsrc": "https://cdn1.epicgames.com/offer/fn/FNBR_38-00_C6MS2_EGS_Launcher_FN_KeyArt_Blade_1200x1600_1200x1600-6aea04d4241e11f924c91cbe18c42203?resize=1&w=360&h=480&quality=medium",
+          "alt": "Fortnite",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 2,
+          "title": "Rocket League",
+          "imgsrc": "https://cdn1.epicgames.com/offer/9773aa1aa54f4f7b80e44bef04986cea/EGS_RocketLeague_PsyonixLLC_S2_1200x1600-90239520d8dce4a685c3f642ff9645a1?resize=1&w=360&h=480&quality=medium",
+          "alt": "Rocket League",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 3,
+          "title": "Grand Theft Auto V Enhanced",
+          "imgsrc": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3?resize=1&w=360&h=480&quality=medium",
+          "alt": "Grand Theft Auto V Enhanced",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "£29.99"
+        },
+        {
+          "id": 4,
+          "title": "Genshin Impact",
+          "imgsrc": "https://cdn1.epicgames.com/offer/879b0d8776ab46a59a129983ba78f0ce/genshintall_1200x1600-4a5697be3925e8cb1f59725a9830cafc?resize=1&w=360&h=480&quality=medium",
+          "alt": "Genshin Impact",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 5,
+          "title": "VALORANT",
+          "imgsrc": "https://cdn1.epicgames.com/offer/cbd5b3d310a54b12bf3fe8c41994174f/EGS_VALORANT_RiotGames_S2_1200x1600-4c5338a8b14b8da8d45bd57298128673?resize=1&w=360&h=480&quality=medium",
+          "alt": "VALORANT",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Top Upcoming Wishlisted",
+      "product": [
+        {
+          "id": 1,
+          "title": "MONGIL: STAR DIVE",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/ba63e2527a8c4b768845919c0d6c788e/mongil-star-dive-1je4v.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "MONGIL: STAR DIVE",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Coming Soon",
+          "badge": "First Run"
+        },
+        {
+          "id": 2,
+          "title": "Tides of Annihilation",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/2f8a03caff764b6ba175c9ee1784d99b/tides-of-annihilation-2h07l.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Tides of Annihilation",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Coming Soon"
+        },
+        {
+          "id": 3,
+          "title": "Subnautica 2",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/011270e3237f4bf69a3459942f005393/subnautica-2-gpqlh.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Subnautica 2",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Coming Soon"
+        },
+        {
+          "id": 4,
+          "title": "XOCIETY",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/950c689c72814c19b60b6976a025e3ce/xociety-s19l3.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "XOCIETY",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Coming Soon"
+        },
+        {
+          "id": 5,
+          "title": "Lowlife Forms",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/7e9368ac3f2a47b1950c0f9363cf395e/lowlife-forms-qo62f.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Lowlife Forms",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Coming Soon"
+        }
+      ]
+    }
+  ],
+  "colslide2": [
+    {
+      "id": 1,
+      "title": "New Releases",
+      "product": [
+        {
+          "id": 1,
+          "title": "Morsels",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/9bc6b69519ab49f29c5b15a62cb275d6/morsels-i7bry.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "Morsels",
+          "href": "#",
+          "off": "-10%",
+          "before": "€14.99",
+          "after": "€13.49"
+        },
+        {
+          "id": 2,
+          "title": "INC.",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/f29f01335f6547d1a1440e92952fa1ff/inc-yd9p1.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "INC.",
+          "href": "#",
+          "off": "-25%",
+          "before": "€3.99",
+          "after": "€2.99",
+          "dis": "Now On Epic"
+        },
+        {
+          "id": 3,
+          "title": "Action Study Runner",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/defab5b998564b659718064c9804c9b5/action-study-runner-1wxfu.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Action Study Runner",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€24.50"
+        },
+        {
+          "id": 4,
+          "title": "CET",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/0ef8c3676ce34cdca79d1361134b0a79/storebound-wu44i.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "CET",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "badge": "First Run"
+        },
+        {
+          "id": 5,
+          "title": "Storebound",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/cea6a7178ab84e6d988b850f9bb33e43/heroes-of-loot-gauntlet-of-power-v4g76.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "Storebound",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€7.19"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Top Player Rated",
+      "product": [
+        {
+          "id": 1,
+          "title": "KINGDOM HEARTS III + Re Mind...",
+          "imgsrc": "https://cdn1.epicgames.com/offer/fn/FNBR_38-00_C6MS2_EGS_Launcher_FN_KeyArt_Blade_1200x1600_1200x1600-6aea04d4241e11f924c91cbe18c42203?resize=1&w=360&h=480&quality=medium",
+          "alt": "KINGDOM HEARTS III",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€59.99"
+        },
+        {
+          "id": 2,
+          "title": "Dead Cells",
+          "imgsrc": "https://cdn1.epicgames.com/offer/9773aa1aa54f4f7b80e44bef04986cea/EGS_RocketLeague_PsyonixLLC_S2_1200x1600-90239520d8dce4a685c3f642ff9645a1?resize=1&w=360&h=480&quality=medium",
+          "alt": "Dead Cells",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€24.99"
+        },
+        {
+          "id": 3,
+          "title": "Hades II",
+          "imgsrc": "https://cdn1.epicgames.com/offer/879b0d8776ab46a59a129983ba78f0ce/genshintall_1200x1600-4a5697be3925e8cb1f59725a9830cafc?resize=1&w=360&h=480&quality=medium",
+          "alt": "Hades II",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€28.99"
+        },
+        {
+          "id": 4,
+          "title": "Clair Obscur: Expedition 33",
+          "imgsrc": "https://cdn1.epicgames.com/offer/cbd5b3d310a54b12bf3fe8c41994174f/EGS_VALORANT_RiotGames_S2_1200x1600-4c5338a8b14b8da8d45bd57298128673?resize=1&w=360&h=480&quality=medium",
+          "alt": "Clair Obscur: Expedition 33",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€49.99"
+        },
+        {
+          "id": 5,
+          "title": "RimWorld",
+          "imgsrc": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3?resize=1&w=360&h=480&quality=medium",
+          "alt": "RimWorld",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€31.99"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Coming Soon",
+      "product": [
+        {
+          "id": 1,
+          "title": "AS I BEGAN TO DREAM",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/ba63e2527a8c4b768845919c0d6c788e/mongil-star-dive-1je4v.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "AS I BEGAN TO DREAM",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Available 11/20/25"
+        },
+        {
+          "id": 2,
+          "title": "Prologue: Go Wayback!",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/2f8a03caff764b6ba175c9ee1784d99b/tides-of-annihilation-2h07l.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Prologue: Go Wayback!",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Available 11/20/25"
+        },
+        {
+          "id": 3,
+          "title": "Retrace the Light",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/011270e3237f4bf69a3459942f005393/subnautica-2-gpqlh.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Retrace the Light",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Available 11/21/25"
+        },
+        {
+          "id": 4,
+          "title": "Akizora Memories - Horizon of...",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/950c689c72814c19b60b6976a025e3ce/xociety-s19l3.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Akizora Memories",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Available 11/21/25"
+        },
+        {
+          "id": 5,
+          "title": "BLACKHAT espionage",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/7e9368ac3f2a47b1950c0f9363cf395e/lowlife-forms-qo62f.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "BLACKHAT espionage",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "",
+          "dis": "Available 11/21/25"
+        }
+      ]
+    }
+  ],
+  "closlider3": [
+    {
+      "id": 1,
+      "title": "Top Add-Ons",
+      "product": [
+        {
+          "id": 1,
+          "title": "Oneiric Shard x6480",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/9e8b37541e614575b4de303d2c2e44cf/arc-raiders-hrxqv.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "Oneiric Shard x6480",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€99.99"
+        },
+        {
+          "id": 2,
+          "title": "The Diamond Diva Pack",
+          "imgsrc": "https://cdn1.epicgames.com/offer/a14a02aa3c8143729605eaf7c93d7501/EGS_Battlefield6_BattlefieldStudios_S2_1200x1600-a88625a836120c55650c83d17a010c25?resize=1&w=360&h=480&quality=medium",
+          "alt": "The Diamond Diva Pack",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€4.49"
+        },
+        {
+          "id": 3,
+          "title": "Rocket League® - Season 20...",
+          "imgsrc": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3?resize=1&w=360&h=480&quality=medium",
+          "alt": "Rocket League Season 20",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€17.08"
+        },
+        {
+          "id": 4,
+          "title": "Oneiric Shard x3280",
+          "imgsrc": "https://cdn1.epicgames.com/epic/offer/RDR2PC1227_Epic%20Games_860x1148-860x1148-b4c2210ee0c3c3b843a8de399bfe7f5c.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "Oneiric Shard x3280",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€59.99"
+        },
+        {
+          "id": 5,
+          "title": "Oneiric Shard x1980",
+          "imgsrc": "https://cdn1.epicgames.com/offer/77f2b98e2cef40c8a7437518bf420e47/EGS_Cyberpunk2077_CDPROJEKTRED_S2_03_1200x1600-b1847981214ac013383111fc457eb9c5?resize=1&w=360&h=480&quality=medium",
+          "alt": "Oneiric Shard x1980",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "€34.99"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Top Free to Play",
+      "product": [
+        {
+          "id": 1,
+          "title": "Fortnite",
+          "imgsrc": "https://cdn1.epicgames.com/offer/fn/FNBR_38-00_C6MS2_EGS_Launcher_FN_KeyArt_Blade_1200x1600_1200x1600-6aea04d4241e11f924c91cbe18c42203?resize=1&w=360&h=480&quality=medium",
+          "alt": "Fortnite",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 2,
+          "title": "Rocket League®",
+          "imgsrc": "https://cdn1.epicgames.com/offer/9773aa1aa54f4f7b80e44bef04986cea/EGS_RocketLeague_PsyonixLLC_S2_1200x1600-90239520d8dce4a685c3f642ff9645a1?resize=1&w=360&h=480&quality=medium",
+          "alt": "Rocket League",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 3,
+          "title": "Genshin Impact",
+          "imgsrc": "https://cdn1.epicgames.com/offer/879b0d8776ab46a59a129983ba78f0ce/genshintall_1200x1600-4a5697be3925e8cb1f59725a9830cafc?resize=1&w=360&h=480&quality=medium",
+          "alt": "Genshin Impact",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 4,
+          "title": "Honkai: Star Rail",
+          "imgsrc": "https://cdn1.epicgames.com/offer/cbd5b3d310a54b12bf3fe8c41994174f/EGS_VALORANT_RiotGames_S2_1200x1600-4c5338a8b14b8da8d45bd57298128673?resize=1&w=360&h=480&quality=medium",
+          "alt": "Honkai: Star Rail",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        },
+        {
+          "id": 5,
+          "title": "Zenless Zone Zero",
+          "imgsrc": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/GTAV_CHARM_Epic_FirstParty_PortraitFOB_1200x1600_R02_1200x1600-a5528b33df876e64f5dee728830c80a3?resize=1&w=360&h=480&quality=medium",
+          "alt": "Zenless Zone Zero",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": "Free"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Top Demos",
+      "product": [
+        {
+          "id": 1,
+          "title": "Football Manager 26 Demo",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/ba63e2527a8c4b768845919c0d6c788e/mongil-star-dive-1je4v.jpg?resize=1&w=360&h=480&quality=medium",
+          "alt": "Football Manager 26 Demo",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": ""
+        },
+        {
+          "id": 2,
+          "title": "PC Building Simulator 2 Demo",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/2f8a03caff764b6ba175c9ee1784d99b/tides-of-annihilation-2h07l.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "PC Building Simulator 2 Demo",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": ""
+        },
+        {
+          "id": 3,
+          "title": "Far Cry® 6 FREE Trial",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/011270e3237f4bf69a3459942f005393/subnautica-2-gpqlh.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Far Cry 6 FREE Trial",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": ""
+        },
+        {
+          "id": 4,
+          "title": "HITMAN World of Assassination ...",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/950c689c72814c19b60b6976a025e3ce/xociety-s19l3.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "HITMAN World of Assassination",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": ""
+        },
+        {
+          "id": 5,
+          "title": "Half Sword Demo",
+          "imgsrc": "https://cdn1.epicgames.com/spt-assets/7e9368ac3f2a47b1950c0f9363cf395e/lowlife-forms-qo62f.png?resize=1&w=360&h=480&quality=medium",
+          "alt": "Half Sword Demo",
+          "href": "#",
+          "off": "",
+          "before": "",
+          "after": ""
+        }
+      ]
+    }
+  ],
+  "acordion": [
+    {
+      "id": 1,
+      "title": "Games",
+      "body": [
+        { "id": 1, "title": "Fortnite", "href": "#" },
+        { "id": 2, "title": "Rocket League", "href": "#" },
+        { "id": 3, "title": "Unreal tournament", "href": "#" },
+        { "id": 4, "title": "infinity Blade", "href": "#" },
+        { "id": 5, "title": "shadow Complex", "href": "#" },
+        { "id": 6, "title": "Robo recall", "href": "#" }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Marketplaces",
+      "body": [
+        { "id": 1, "title": "Epic Games Store", "href": "#" },
+        { "id": 2, "title": "Fab", "href": "#" },
+        { "id": 3, "title": "Sketchfab", "href": "#" },
+        { "id": 4, "title": "ArtStation", "href": "#" },
+        { "id": 5, "title": "Store Refund policy", "href": "#" },
+        { "id": 6, "title": "Store EULA", "href": "#" }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Tools",
+      "body": [
+        { "id": 1, "title": "Epic Games Store", "href": "#" },
+        { "id": 2, "title": "Fab", "href": "#" },
+        { "id": 3, "title": "Sketchfab", "href": "#" },
+        { "id": 4, "title": "ArtStation", "href": "#" },
+        { "id": 5, "title": "Store Refund policy", "href": "#" },
+        { "id": 6, "title": "Store EULA", "href": "#" }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Online Services",
+      "body": [
+        { "id": 1, "title": "Epic Games Store", "href": "#" },
+        { "id": 2, "title": "Fab", "href": "#" },
+        { "id": 3, "title": "Sketchfab", "href": "#" },
+        { "id": 4, "title": "ArtStation", "href": "#" },
+        { "id": 5, "title": "Store Refund policy", "href": "#" },
+        { "id": 6, "title": "Store EULA", "href": "#" }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Company",
+      "body": [
+        { "id": 1, "title": "Epic Games Store", "href": "#" },
+        { "id": 2, "title": "Fab", "href": "#" },
+        { "id": 3, "title": "Sketchfab", "href": "#" },
+        { "id": 4, "title": "ArtStation", "href": "#" },
+        { "id": 5, "title": "Store Refund policy", "href": "#" },
+        { "id": 6, "title": "Store EULA", "href": "#" }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Resources",
+      "body": [
+        { "id": 1, "title": "Epic Games Store", "href": "#" },
+        { "id": 2, "title": "Fab", "href": "#" },
+        { "id": 3, "title": "Sketchfab", "href": "#" },
+        { "id": 4, "title": "ArtStation", "href": "#" },
+        { "id": 5, "title": "Store Refund policy", "href": "#" },
+        { "id": 6, "title": "Store EULA", "href": "#" }
+      ]
+    }
+  ],
+  "Footer": [
+    {
+      "title": "Games",
+      "items": [
+        "Fortnite",
+        "Fall Guys",
+        "Rocket League",
+        "Unreal Tournament",
+        "Infinity Blade",
+        "Shadow Complex",
+        "Robo Recall"
+      ]
+    },
+    {
+      "title": "Marketplaces",
+      "items": [
+        "Epic Games Store",
+        "Fab",
+        "Sketchfab",
+        "ArtStation",
+        "Store Refund Policy",
+        "Store EULA"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Unreal Engine",
+        "UEFN",
+        "MetaHuman",
+        "Twinmotion",
+        "Megascans",
+        "RealityScan",
+        "RAD Game Tools"
+      ]
+    },
+    {
+      "title": "Online Services",
+      "items": [
+        "Epic Online Services",
+        "Kids Web Services",
+        "Services Agreement",
+        "Acceptable Use Policy",
+        "Trust Statement",
+        "Subprocessor List"
+      ]
+    },
+    {
+      "title": "Company",
+      "items": ["About", "Newsroom", "Careers", "Students", "UX Research"]
+    },
+    {
+      "title": "Resources",
+      "items": [
+        "Dev Community",
+        "MegaGrants",
+        "Support-A-Creator",
+        "Creator Agreement",
+        "Distribute on Epic Games",
+        "Unreal Engine Branding Guidelines",
+        "Fan Art Policy",
+        "Community Rules",
+        "EU Digital Services Act Inquiries",
+        "Epic Pro Support"
+      ]
+    }
+  ],
+  "footerend": {
+    "desc": "© 2025, Epic Games, Inc. All rights reserved. Epic, Epic Games, the Epic Games logo, Fortnite, the Fortnite logo, Unreal, Unreal Engine, the Unreal Engine logo, Unreal Tournament, and the Unreal Tournament logo are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. Other brands or product names are the trademarks of their respective owners. Our websites may contain links to other sites and resources provided by third parties. These links are provided for your convenience only. Epic Games has no control over the contents of those sites or resources, and accepts no responsibility for them or for any loss or damage that may arise from your use of them.",
+    "items": [
+      "Terms of Service",
+      "Privacy Policy",
+      "Safety & security",
+      "Store refund policy",
+      "Publisher Index",
+      "Cookies Settings"
+    ]
+  }
+}
